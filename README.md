@@ -1,4 +1,4 @@
-\# Liftify
+# Liftify
 
 
 
@@ -10,11 +10,11 @@ Liftify is an Android workout tracking application focused on making workout log
 
 
 
-\## Current Status
+## Current Status
 
 
 
-\*\*Version 2.0 | Active Development\*\*
+**Version 2.0 | Active Development**
 
 
 
@@ -26,15 +26,15 @@ The project is actively being developed, with upcoming work focused on improving
 
 
 
-\---
+---
 
 
 
-\## Screenshots
+## Screenshots
 
 
 
-\### Home Dashboard
+### Home Dashboard
 
 
 
@@ -42,11 +42,11 @@ Quick overview of recent workout activity, weekly volume, streaks, personal reco
 
 
 
-!\[Liftify Home Dashboard](screenshots/01-home.png)
+![Liftify Home Dashboard](screenshots/01-home.png)
 
 
 
-\### Workouts \& Routines
+### Workouts \& Routines
 
 
 
@@ -54,11 +54,11 @@ Start an empty workout or launch saved routines.
 
 
 
-!\[Liftify Workouts](screenshots/02-workout.png)
+![Liftify Workouts](screenshots/02-workout.png)
 
 
 
-\### Active Workout
+### Active Workout
 
 
 
@@ -66,11 +66,11 @@ Track exercises, sets, weight, repetitions, notes, and workout duration during a
 
 
 
-!\[Liftify Active Workout](screenshots/03-active-workout.png)
+![Liftify Active Workout](screenshots/03-active-workout.png)
 
 
 
-\### Workout Completion
+### Workout Completion
 
 
 
@@ -78,11 +78,11 @@ Review workout duration, exercises, sets, volume, streaks, and newly achieved pe
 
 
 
-!\[Liftify Workout Complete](screenshots/04-workout-complete.png)
+![Liftify Workout Complete](screenshots/04-workout-complete.png)
 
 
 
-\### Workout History
+### Workout History
 
 
 
@@ -90,11 +90,11 @@ Browse completed workouts with their dates, duration, total volume, and number o
 
 
 
-!\[Liftify Workout History](screenshots/05-workout-history.png)
+![Liftify Workout History](screenshots/05-workout-history.png)
 
 
 
-\### Profile \& Progress
+### Profile \& Progress
 
 
 
@@ -102,11 +102,11 @@ Track body weight, weight changes, and historical body-weight progress.
 
 
 
-!\[Liftify Profile](screenshots/06-profile.png)
+![Liftify Profile](screenshots/06-profile.png)
 
 
 
-\### Settings
+### Settings
 
 
 
@@ -114,111 +114,111 @@ Configure appearance, Health Connect, measurement units, weight reminders, and a
 
 
 
-!\[Liftify Settings](screenshots/07-settings.png)
+![Liftify Settings](screenshots/07-settings.png)
 
 
 
-\---
+---
 
 
 
-\## Features
+## Features
 
 
 
-\### Workout Tracking
+### Workout Tracking
 
 
 
-\- Log exercises and sets
+- Log exercises and sets
 
-\- Track weight and repetitions
+- Track weight and repetitions
 
-\- Active workout timer
+- Active workout timer
 
-\- Rest timers
+- Rest timers
 
-\- Workout completion validation
+- Workout completion validation
 
-\- Workout summary calculations
+- Workout summary calculations
 
-\- Local workout persistence
+- Local workout persistence
 
-\- Workout history
+- Workout history
 
 
 
-\### Routines
+### Routines
 
 
 
-\- Create workout routines
+- Create workout routines
 
-\- Edit existing routines
+- Edit existing routines
 
-\- Routine details
+- Routine details
 
-\- Exercise library
+- Exercise library
 
-\- Persistent routine data
+- Persistent routine data
 
 
 
-\### Dashboard \& Progress
+### Dashboard \& Progress
 
 
 
-\- Workout statistics
+- Workout statistics
 
-\- Weekly volume
+- Weekly volume
 
-\- Recent workout information
+- Recent workout information
 
-\- Workout history
+- Workout history
 
-\- Personal record tracking
+- Personal record tracking
 
-\- Streak tracking
+- Streak tracking
 
-\- Body-weight tracking
+- Body-weight tracking
 
 
 
-\### Account \& Settings
+### Account \& Settings
 
 
 
-\- Email and password authentication
+- Email and password authentication
 
-\- Google Sign-In
+- Google Sign-In
 
-\- Logout confirmation
+- Logout confirmation
 
-\- Account settings
+- Account settings
 
-\- Account deletion
+- Account deletion
 
-\- Appearance settings
+- Appearance settings
 
-\- Measurement preferences
+- Measurement preferences
 
 
 
-\### Health
+### Health
 
 
 
-\- Health Connect foundation
+- Health Connect foundation
 
-\- Offline-first workout data handling
+- Offline-first workout data handling
 
 
 
-\---
+---
 
 
 
-\## Tech Stack
+## Tech Stack
 
 
 
@@ -250,15 +250,15 @@ Configure appearance, Health Connect, measurement units, weight reminders, and a
 
 
 
-\---
+---
 
 
 
-\## Architecture
+## Architecture
 
 
 
-Liftify follows an \*\*MVVM architecture\*\* with an offline-first design.
+Liftify follows an **MVVM architecture** with an offline-first design.
 
 
 
@@ -266,15 +266,15 @@ The application is structured around:
 
 
 
-\- \*\*UI\*\* - Jetpack Compose screens and components
+- **UI** - Jetpack Compose screens and components
 
-\- \*\*ViewModels\*\* - UI state and user interaction
+- **ViewModels** - UI state and user interaction
 
-\- \*\*Repositories\*\* - Data access and application logic
+- **Repositories** - Data access and application logic
 
-\- \*\*Local persistence\*\* - Workout data stored locally
+- **Local persistence** - Workout data stored locally
 
-\- \*\*Firebase\*\* - Authentication and cloud functionality
+- **Firebase** - Authentication and cloud functionality
 
 
 
@@ -282,11 +282,11 @@ The architecture is designed so that the core workout logging experience does no
 
 
 
-\---
+---
 
 
 
-\## Offline-First Design
+## Offline-First Design
 
 
 
@@ -313,4 +313,7 @@ Workout continues without internet
 &#x20;   ↓
 
 Cloud synchronization when available
+
+
+
 
