@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Liftify</string>
+    <string name="liftify_logo_letter">L</string>
+    <string name="liftify_tagline">Track Every Rep.</string>
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="continue_with_email">Continue with Email</string>
+    <string name="already_have_account">Already have an account?</string>
+    <string name="log_in">Log In</string>
+
+    <!-- Authentication -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Log in to your account</string>
+    <string name="register_title">Create Account</string>
+    <string name="register_subtitle">Start your fitness journey</string>
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="forgot_password_subtitle">Enter your email to reset password</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="confirm_password_label">Confirm Password</string>
+    <string name="forgot_password_link">Forgot Password?</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="reset_password_button">Reset Password</string>
+    <string name="back_to_login">Back to Login</string>
+    <string name="email_error">Invalid email address</string>
+    <string name="password_error">Password must be at least 6 characters</string>
+    <string name="confirm_password_error">Passwords do not match</string>
+</resources>

@@ -1,0 +1,25 @@
+package com.adityaverma.liftify.navigation
+
+object LiftifyRoute {
+    const val Splash = "splash"
+    const val Welcome = "welcome"
+    const val Login = "login"
+    const val Register = "register"
+    const val ForgotPassword = "forgot_password"
+    const val Main = "main"
+    const val Home = "home"
+    const val WorkoutTab = "workout_tab"
+    const val Profile = "profile"
+    const val EditProfile = "edit_profile"
+    const val Settings = "settings"
+    const val HealthConnectSettings = "health_connect_settings"
+    const val ExerciseList = "exercise_list?from={from}"
+    const val ExerciseDetail = "exercise_detail/{exerciseId}"
+    const val RoutineEditor = "routine_editor"
+    const val RoutineDetail = "routine_detail/{routineId}"
+    const val ActiveWorkout = "active_workout"
+    const val WorkoutSummary = "workout_summary/{workoutId}"
+    const val WorkoutDetail = "workout_detail/{workoutId}"
+    const val History = "history"
+    const val RoutineSearch = "routine_search"
+}

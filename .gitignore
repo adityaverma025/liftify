@@ -1,0 +1,34 @@
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Native build
+.externalNativeBuild/
+.cxx/
+
+# OS files
+.DS_Store
+
+# Generated captures
+captures/
+
+# Internal development artifacts
+.artifacts/
+
+# Internal development documentation
+AGENTS.md
+tasks.md
+
+# Internal project documentation
+docs/AI_INSTRUCTIONS.md
+docs/PRD/10_AI_Guide.md
+docs/Meeting_Notes/
+docs/Wireframes/
+
+# Firebase configuration
+app/google-services.json
