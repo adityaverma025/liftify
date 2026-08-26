@@ -1,39 +1,106 @@
-# Project Status
+# Liftify Project Status
 
-## Milestone 1: Foundation [Completed]
+## Current Release
+
+**Version 2.0.0**
+
+Liftify is an actively developed, offline-first Android workout tracking application.
+
+## Completed
+
+### Foundation
 - Splash Screen
-- Basic Navigation
-- Design System
 - Welcome Screen
+- Design System
+- Navigation
+- Material 3 UI
 
-## Milestone 2: Authentication [Completed]
-- UI Screens (Login, Register, Forgot Password)
-- ViewModels & Logic
-- Repository Pattern
-- Navigation Flow
+### Authentication
+- Email/Password registration
+- Login
+- Forgot Password
+- Google Sign-In
+- Authentication state handling
+- Logout confirmation
+- Account settings
+- Account deletion with re-authentication
 
-## Milestone 3: Workout Engine MVP [Completed]
+### Workout System
 - Exercise Library
 - Routine Builder
-- Active Workout Lifecycle
-- Workout Summary Calculations
-- Local Workout Persistence [Bug Fixed]
-- Workout History Screen
-- Routine Builder [Form State Fixed]
-- Navigation transitions [Animated]
-- Active Workout [Finish Validation Fixed]
-- Routine Details Screen [Implemented]
-- Active Workout [Exit Confirmation & UI Stability Fixed]
-- Routine Editing [Implemented]
-- Theme Foundation V2 [Implemented]
-- Branding Unification [Implemented]
-- Local Data Persistence [Robustness Fix Implemented]
-- Health Connect Foundation [Implemented]
-- 3-Tab Bottom Navigation [Implemented]
-- Home Dashboard Stats & Progress [Implemented]
-- Profile & Appearance Settings [Implemented]
-- Firebase Authentication (Email/Password) [Implemented]
-- Google Sign-In (Credential Manager) [Implemented]
-- Account Management (Logout Confirmation, Account Settings, Delete Account) [Implemented]
+- Routine Editing
+- Routine Details
+- Active Workout
+- Set logging
+- Workout timer
+- Rest timer
+- Workout completion
+- Workout summary
+- Total volume calculation
+- Total set calculation
+- Empty workout validation
+- Workout persistence
+- Workout History
 
-## Next: Home & Dashboard Improvements
+### Dashboard & Progress
+- 3-tab navigation
+- Home Dashboard
+- Weekly workout statistics
+- Training volume
+- Workout streaks
+- Recent workout information
+- Profile
+- Body-weight tracking
+
+### UI & Experience
+- Light / Dark / System appearance
+- Persistent appearance preferences
+- Navigation animations
+- Unified Liftify branding
+- Improved scrolling performance
+- Workout timer stability
+- Improved state management
+
+### Health
+- Health Connect foundation
+- Exercise session permissions
+- Calories
+- Steps
+- Distance
+- Heart rate
+
+### Data & Reliability
+- Local JSON persistence
+- Legacy data sanitization
+- Missing-field migration
+- Workout lifecycle state reset
+- Duplicate-save prevention
+- Empty-workout prevention
+
+## Current Focus
+
+### Home & Dashboard Improvements
+
+The next development phase focuses on improving the dashboard experience and continuing to expand workout and progress functionality.
+
+## Planned
+
+- Exercise search
+- Custom exercises
+- Routine folders
+- Personal records
+- Expanded progress tracking
+- Improved streak tracking
+- Room database
+- Firestore synchronization
+- Background synchronization
+- Premium features
+- Google Play Billing
+- Expanded automated testing
+- Production release
+
+## Development Status
+
+**Active Development**
+
+Latest distributed release: **v2.0.0**
